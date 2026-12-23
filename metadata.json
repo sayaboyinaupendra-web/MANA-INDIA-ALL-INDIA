@@ -1,0 +1,6 @@
+{
+  "name": "Mana India Hub",
+  "description": "Independent citizen directory connecting Andhra Pradesh and all-India government portals, police websites, municipal/panchayat/MGNREGA services, temples, health & blood banks, and helplines across 13 Indian languages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

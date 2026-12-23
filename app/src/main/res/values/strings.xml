@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Mana India Hub</string>
+    <string name="cd_hero_banner">India and Andhra Pradesh civic heritage illustration banner</string>
+    <string name="cd_open_portal">Open website</string>
+    <string name="cd_bookmark_portal">Save portal</string>
+    <string name="cd_unbookmark_portal">Remove saved portal</string>
+    <string name="cd_language_toggle">Choose app language</string>
+    <string name="cd_search_portals">Search government websites</string>
+    <string name="cd_clear_search">Clear search query</string>
+    <string name="cd_add_custom_link">Add custom website link</string>
+    <string name="cd_delete_custom_link">Delete custom website link</string>
+    <string name="cd_dial_helpline">Dial helpline number</string>
+    <string name="cd_browser_back">Navigate back</string>
+    <string name="cd_browser_forward">Navigate forward</string>
+    <string name="cd_browser_reload">Reload website</string>
+    <string name="cd_browser_share">Share website link</string>
+    <string name="cd_browser_copy">Copy website link</string>
+    <string name="cd_browser_external">Open in external browser</string>
+    <string name="cd_close_browser">Close website viewer</string>
+    <string name="cd_verified_https">Secure HTTPS connection</string>
+</resources>

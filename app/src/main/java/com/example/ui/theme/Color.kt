@@ -1,0 +1,75 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Light Palette — Warm Ivory Canvas, Godavari Teal Primary, Turmeric Gold Secondary
+val GodavariTeal = Color(0xFF0B4F4A)
+val GodavariTealLight = Color(0xFF146B64)
+val GodavariTealContainer = Color(0xFFD2ECE8)
+val OnGodavariTealContainer = Color(0xFF042926)
+
+val TurmericGold = Color(0xFFB86B14)
+val TurmericGoldBright = Color(0xFFE59B38)
+val TurmericGoldContainer = Color(0xFFFFE7C4)
+val OnTurmericGoldContainer = Color(0xFF3A1F00)
+
+val RiverSage = Color(0xFF3F6A63)
+val RiverSageContainer = Color(0xFFDAEBE7)
+val OnRiverSageContainer = Color(0xFF0E2925)
+
+val IvoryBackground = Color(0xFFFAF8F3)
+val IvorySurface = Color(0xFFFFFFFF)
+val IvorySurfaceVariant = Color(0xFFEDF2F0)
+val IvorySurfaceContainerLow = Color(0xFFF4F6F4)
+val IvorySurfaceContainerHigh = Color(0xFFE5ECE9)
+val DeepInk = Color(0xFF14211F)
+val MutedInk = Color(0xFF4A5D5A)
+val WarmOutline = Color(0xFFCFDAD7)
+val WarmOutlineVariant = Color(0xFFE2EAE7)
+
+val TerracottaError = Color(0xFFB42318)
+val TerracottaErrorContainer = Color(0xFFFEE4E2)
+val OnTerracottaErrorContainer = Color(0xFF55160C)
+
+// Category Accent Tints (semantic, harmonious with the teal/gold palette)
+val CategoryCivicTint = Color(0xFF0B5D57)
+val CategoryLandTint = Color(0xFF7B5422)
+val CategoryWelfareTint = Color(0xFF2E6B47)
+val CategoryPowerTint = Color(0xFFB86B14)
+val CategoryTransportTint = Color(0xFF225B7A)
+val CategoryHealthTint = Color(0xFFA63D40)
+val CategoryEducationTint = Color(0xFF4A518C)
+val CategoryAgriTint = Color(0xFF4A6B29)
+
+// Dark Palette — Deep Night Slate-Teal, Luminous Aqua Primary, Warm Amber Gold Secondary
+val DarkBackground = Color(0xFF0D1716)
+val DarkSurface = Color(0xFF132220)
+val DarkSurfaceVariant = Color(0xFF1C302D)
+val DarkSurfaceContainerLow = Color(0xFF111D1B)
+val DarkSurfaceContainerHigh = Color(0xFF213734)
+val DarkPrimary = Color(0xFF72D2C7)
+val DarkOnPrimary = Color(0xFF003733)
+val DarkPrimaryContainer = Color(0xFF0E4D48)
+val DarkOnPrimaryContainer = Color(0xFFC4F2EC)
+val DarkSecondary = Color(0xFFF4BA66)
+val DarkOnSecondary = Color(0xFF452800)
+val DarkSecondaryContainer = Color(0xFF5E3906)
+val DarkOnSecondaryContainer = Color(0xFFFFDFB2)
+val DarkTertiary = Color(0xFF9ACFC6)
+val DarkOnTertiary = Color(0xFF093630)
+val DarkTertiaryContainer = Color(0xFF214E47)
+val DarkOnTertiaryContainer = Color(0xFFC6ECE5)
+val DarkInk = Color(0xFFE7F0EE)
+val DarkMutedInk = Color(0xFFA5B8B4)
+val DarkOutline = Color(0xFF354B48)
+val DarkOutlineVariant = Color(0xFF243936)
+val DarkError = Color(0xFFFDA29B)
+val DarkErrorContainer = Color(0xFF7A271A)
+val DarkOnErrorContainer = Color(0xFFFEE4E2)
+
+// Subtle gradient endpoints for hero card & icon accents
+val HeroOverlayStart = Color(0xF0083834)
+val HeroOverlayMid = Color(0xC80B4F4A)
+val HeroOverlayEnd = Color(0x550B4F4A)
+val VerifiedHttpsGreen = Color(0xFF157A46)
+val VerifiedHttpsGreenDark = Color(0xFF6DD59E)
